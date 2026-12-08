@@ -1,2 +1,3 @@
 # InventoryApp
-Inventory application extracted from hardbuukzz/dotnet-codespaces
+persiapan repo untuk kelompok 2 
+UNITAMA
